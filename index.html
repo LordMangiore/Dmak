@@ -157,7 +157,7 @@ gtag('event','phone_call',{link_location:a.closest('header')?'header':a.closest(
       <a class="phone" href="tel:+13144209851">(314) 420-9851</a>
       <div class="cd">Open daily 8:00a – 8:00p<br><b>Same-day repairs on most calls</b></div>
     </div>
-    <form class="form-card" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/">
+    <form class="form-card" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-netlify-recaptcha="true" action="/thanks/">
       <input type="hidden" name="form-name" value="quote">
       <p style="display:none"><label>Skip if human: <input name="bot-field"></label></p>
       <div class="k">Free quote in 60 seconds</div>
@@ -171,6 +171,7 @@ gtag('event','phone_call',{link_location:a.closest('header')?'header':a.closest(
         <option value="" disabled selected>What's the problem?</option><option>AC isn't cooling</option><option>No heat</option><option>Strange noise or smell</option><option>High energy bills</option><option>New system / replacement</option><option>Tune-up &amp; maintenance</option>
       </select>
       <textarea name="message" rows="3" placeholder="Anything else we should know?" aria-label="Anything else we should know?"></textarea>
+      <div class="recaptcha" data-netlify-recaptcha="true"></div>
       <button class="btn btn-dark btn-block" type="submit">Send my request →</button>
       <div class="form-fine">No obligation · usually answered within the hour · <a href="/schedule-a/" style="font-weight:800;color:inherit;text-decoration:underline">book a visit online</a> · <a href="/privacy/" style="color:inherit">privacy</a></div>
     </form>

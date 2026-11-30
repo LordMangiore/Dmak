@@ -200,7 +200,9 @@ const svcCard = (s, citySlug) => `<a class="svc-card" href="/services/${s.id}/${
       <div class="body"><div class="nm">${amp(s.name)}</div><div class="sh">${amp(s.short)}</div></div>
     </a>`;
 
-const quoteFormCard = () => `<form class="form-card" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks/">
+// data-netlify-recaptcha: Netlify rejects any POST without a valid reCAPTCHA token, which stops
+// bots that post straight to the form endpoint (the honeypot alone didn't). Netlify allows one per page.
+const quoteFormCard = () => `<form class="form-card" name="quote" method="POST" data-netlify="true" netlify-honeypot="bot-field" data-netlify-recaptcha="true" action="/thanks/">
       <input type="hidden" name="form-name" value="quote">
       <p style="display:none"><label>Skip if human: <input name="bot-field"></label></p>
       <div class="k">Free quote in 60 seconds</div>
@@ -214,6 +216,7 @@ const quoteFormCard = () => `<form class="form-card" name="quote" method="POST" 
         <option value="" disabled selected>What's the problem?</option><option>AC isn't cooling</option><option>No heat</option><option>Strange noise or smell</option><option>High energy bills</option><option>New system / replacement</option><option>Tune-up &amp; maintenance</option>
       </select>
       <textarea name="message" rows="3" placeholder="Anything else we should know?" aria-label="Anything else we should know?"></textarea>
+      <div class="recaptcha" data-netlify-recaptcha="true"></div>
       <button class="btn btn-dark btn-block" type="submit">Send my request →</button>
       <div class="form-fine">No obligation · usually answered within the hour · <a href="${BOOK_URL}" style="font-weight:800;color:inherit;text-decoration:underline">book a visit online</a> · <a href="/privacy/" style="color:inherit">privacy</a></div>
     </form>`;

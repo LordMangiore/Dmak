@@ -239,6 +239,7 @@ h2.title{font:900 40px 'Archivo';text-transform:uppercase;letter-spacing:-.01em;
 .form-card .k{font:800 22px 'Archivo';margin-bottom:16px}
 .form-card input,.form-card select,.form-card textarea{width:100%;border:1px solid var(--inb);border-radius:10px;padding:14px;font:500 15px 'Mulish';margin-bottom:11px;background:var(--cream);color:#3a352e;font-family:'Mulish'}
 .form-card textarea{resize:vertical}
+.recaptcha{min-height:78px;margin-bottom:11px;overflow:hidden}
 .form-card button{margin-top:3px}
 .form-fine{text-align:center;font:500 12px 'Mulish';color:var(--ml3);margin-top:12px}
 
